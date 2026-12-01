@@ -14,7 +14,7 @@
 | Hobbies | `HobbiesController` | Eisenmann |
 | _(team member info – required table)_ | | |
 | FavoriteMovies | `FavoriteMoviesController` | Cowins |
-| _(table 4)_ | | |
+| ITProjects | `ITProjectsController` | Njie |
 
 ## Adding your table
 1. Add your model in `Models/` (at least 5 columns, with a `[Key]` primary key).
