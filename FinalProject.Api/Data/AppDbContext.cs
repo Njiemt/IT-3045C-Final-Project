@@ -11,6 +11,7 @@ namespace FinalProject.Api.Data
         public DbSet<Hobby> Hobbies { get; set; }
         public DbSet<ITProject> ITProjects { get; set; }
         public DbSet<FavoriteMovie> FavoriteMovies { get; set; }
+        public DbSet<Members> Members { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -66,6 +67,17 @@ namespace FinalProject.Api.Data
                     WatchDate = new DateTime(2016, 4, 1),
                     Description = "An insurance salesman unaware that his entire life is a 24/7 reality television show set inside a massive dome slowly uncovers the truth and fights to escape.",
                     PersonalRating = 10.0
+                }
+            );
+
+            modelBuilder.Entity<Members>().HasData(
+                new Members
+                {
+                    MemberID = 1,
+                    FullName = "Mohamed Njie",
+                    Birthdate = new DateTime(2007, 7, 2),
+                    CollegeProgram = "Information technology software dev",
+                    YearInProgram = "2nd"
                 }
             );
         }
