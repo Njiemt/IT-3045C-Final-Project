@@ -12,7 +12,7 @@
 | Table   | Controller          | Owner |
 |---------|---------------------|-------|
 | Hobbies | `HobbiesController` | Eisenmann |
-| _(team member info – required table)_ | | |
+| Members | `MembersController` | DeGrace |
 | FavoriteMovies | `FavoriteMoviesController` | Cowins |
 | ITProjects | `ITProjectsController` | Njie |
 
