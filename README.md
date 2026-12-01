@@ -13,7 +13,7 @@
 |---------|---------------------|-------|
 | Hobbies | `HobbiesController` | Eisenmann |
 | _(team member info – required table)_ | | |
-| _(table 3)_ | | |
+| FavoriteMovies | `FavoriteMoviesController` | Cowins |
 | _(table 4)_ | | |
 
 ## Adding your table
