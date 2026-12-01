@@ -219,6 +219,47 @@ namespace FinalProject.Api.Migrations
                             Technologies = "C#, ASP.NET Core, SQL Server"
                         });
                 });
+
+            modelBuilder.Entity("FinalProject.Api.Models.Member", b =>
+                {
+                    b.Property<int>("MemberID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("MemberID"));
+
+                    b.Property<DateTime>("Birthdate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("CollegeProgram")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("FullName")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
+
+                    b.Property<string>("YearInProgram")
+                        .IsRequired()
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
+
+                    b.HasKey("MemberID");
+
+                    b.ToTable("Members");
+
+                    b.HasData(
+                        new
+                        {
+                            MemberID = 1,
+                            Birthdate = new DateTime(2007, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Software Application Development",
+                            FullName = "Hudson DeGrace",
+                            YearInProgram = "Junior"
+                        });
+                });
 #pragma warning restore 612, 618
         }
     }
