@@ -10,6 +10,7 @@ namespace FinalProject.Api.Data
         // One DbSet per team member's table. Add yours below.
         public DbSet<Hobby> Hobbies { get; set; }
         public DbSet<ITProject> ITProjects { get; set; }
+        public DbSet<FavoriteMovie> FavoriteMovies { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
@@ -45,6 +46,28 @@ namespace FinalProject.Api.Data
                     IsCompleted = false,
                     CompletionDate = null
                 });
+
+            modelBuilder.Entity<FavoriteMovie>().HasData(
+                new FavoriteMovie
+                {
+                    MovieId = 1,
+                    MovieName = "Hunger Games: Sunrise On the Reaping",
+                    ReleaseDate = new DateTime(2026, 11, 20),
+                    WatchDate = new DateTime(2026, 11, 24),
+                    Description = "16-year-old Haymitch Abernathy lives in the impoverished District 12 with his family and girlfriend, Lenore Dove Baird. When the annual reaping falls on his birthday, Haymitch is selected to compete in the 50th Hunger Games.",
+                    PersonalRating = 9.5
+                },
+
+                new FavoriteMovie
+                {
+                    MovieId = 2,
+                    MovieName = "The Truman Show",
+                    ReleaseDate = new DateTime(1998, 6, 5),
+                    WatchDate = new DateTime(2016, 4, 1),
+                    Description = "An insurance salesman unaware that his entire life is a 24/7 reality television show set inside a massive dome slowly uncovers the truth and fights to escape.",
+                    PersonalRating = 10.0
+                }
+            );
         }
     }
 }

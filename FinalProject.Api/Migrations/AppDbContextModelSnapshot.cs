@@ -22,6 +22,56 @@ namespace FinalProject.Api.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("FinalProject.Api.Models.FavoriteMovie", b =>
+                {
+                    b.Property<int>("MovieId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("MovieId"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("MovieName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<double>("PersonalRating")
+                        .HasColumnType("float");
+
+                    b.Property<DateTime>("ReleaseDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<DateTime>("WatchDate")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("MovieId");
+
+                    b.ToTable("FavoriteMovies");
+
+                    b.HasData(
+                        new
+                        {
+                            MovieId = 1,
+                            Description = "16-year-old Haymitch Abernathy lives in the impoverished District 12 with his family and girlfriend, Lenore Dove Baird. When the annual reaping falls on his birthday, Haymitch is selected to compete in the 50th Hunger Games.",
+                            MovieName = "Hunger Games: Sunrise On the Reaping",
+                            PersonalRating = 9.5,
+                            ReleaseDate = new DateTime(2026, 11, 20, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            WatchDate = new DateTime(2026, 11, 24, 0, 0, 0, 0, DateTimeKind.Unspecified)
+                        },
+                        new
+                        {
+                            MovieId = 2,
+                            Description = "An insurance salesman unaware that his entire life is a 24/7 reality television show set inside a massive dome slowly uncovers the truth and fights to escape.",
+                            MovieName = "The Truman Show",
+                            PersonalRating = 10.0,
+                            ReleaseDate = new DateTime(1998, 6, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            WatchDate = new DateTime(2016, 4, 1, 0, 0, 0, 0, DateTimeKind.Unspecified)
+                        });
+                });
+
             modelBuilder.Entity("FinalProject.Api.Models.Hobby", b =>
                 {
                     b.Property<int>("HobbyId")
