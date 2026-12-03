@@ -274,6 +274,14 @@ namespace FinalProject.Api.Migrations
                             CollegeProgram = "Software Application Development",
                             FullName = "Hudson DeGrace",
                             YearInProgram = "Junior"
+                        },
+                        new
+                        {
+                            MemberID = 4,
+                            Birthdate = new DateTime(2006, 7, 28, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "BSIT: Software Application Development",
+                            FullName = "Alex Eisenmann",
+                            YearInProgram = "3rd"
                         });
                 });
 #pragma warning restore 612, 618

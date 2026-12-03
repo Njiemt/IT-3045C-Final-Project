@@ -96,6 +96,15 @@ namespace FinalProject.Api.Data
                     Birthdate = new DateTime(2007, 7, 5),
                     CollegeProgram = "Software Application Development",
                     YearInProgram = "Junior"
+                },
+
+                new Members
+                {
+                    MemberID = 4,
+                    FullName = "Alex Eisenmann",
+                    Birthdate = new DateTime(2006, 7, 28),
+                    CollegeProgram = "BSIT: Software Application Development",
+                    YearInProgram = "3rd"
                 }
             );
         }
