@@ -78,6 +78,24 @@ namespace FinalProject.Api.Data
                     Birthdate = new DateTime(2007, 7, 2),
                     CollegeProgram = "Information technology software dev",
                     YearInProgram = "2nd"
+                },
+
+                new Members
+                {
+                    MemberID = 2,
+                    FullName = "Nadia Cowins",
+                    Birthdate = new DateTime(2007, 5, 6),
+                    CollegeProgram = "BS Software Application Development, BSIT: Data Technologies",
+                    YearInProgram = "2nd"
+                },
+
+                new Members
+                {
+                    MemberID = 3,
+                    FullName = "Hudson DeGrace",
+                    Birthdate = new DateTime(2007, 7, 5),
+                    CollegeProgram = "Software Application Development",
+                    YearInProgram = "Junior"
                 }
             );
         }

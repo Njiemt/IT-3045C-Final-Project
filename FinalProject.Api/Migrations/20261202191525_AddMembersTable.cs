@@ -3,6 +3,8 @@ using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
+#pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
+
 namespace FinalProject.Api.Migrations
 {
     /// <inheritdoc />
@@ -30,7 +32,12 @@ namespace FinalProject.Api.Migrations
             migrationBuilder.InsertData(
                 table: "Members",
                 columns: new[] { "MemberID", "Birthdate", "CollegeProgram", "FullName", "YearInProgram" },
-                values: new object[] { 1, new DateTime(2007, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), "Software Application Development", "Hudson DeGrace", "Junior" });
+                values: new object[,]
+                {
+                    { 1, new DateTime(2007, 7, 2, 0, 0, 0, 0, DateTimeKind.Unspecified), "Information technology software dev", "Mohamed Njie", "2nd" },
+                    { 2, new DateTime(2007, 5, 6, 0, 0, 0, 0, DateTimeKind.Unspecified), "BS Software Application Development, BSIT: Data Technologies", "Nadia Cowins", "2nd" },
+                    { 3, new DateTime(2007, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified), "Software Application Development", "Hudson DeGrace", "Junior" }
+                });
         }
 
         /// <inheritdoc />

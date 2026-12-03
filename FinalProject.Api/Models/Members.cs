@@ -2,7 +2,7 @@
 
 namespace FinalProject.Api.Models
 {
-    public class Member
+    public class Members
     {
         [Key]
         public int MemberID { get; set; }

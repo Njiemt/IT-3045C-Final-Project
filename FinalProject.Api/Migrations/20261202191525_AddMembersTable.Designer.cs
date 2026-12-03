@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace FinalProject.Api.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20261201201856_AddMembersTable")]
+    [Migration("20261202191525_AddMembersTable")]
     partial class AddMembersTable
     {
         /// <inheritdoc />
@@ -223,7 +223,7 @@ namespace FinalProject.Api.Migrations
                         });
                 });
 
-            modelBuilder.Entity("FinalProject.Api.Models.Member", b =>
+            modelBuilder.Entity("FinalProject.Api.Models.Members", b =>
                 {
                     b.Property<int>("MemberID")
                         .ValueGeneratedOnAdd()
@@ -257,10 +257,18 @@ namespace FinalProject.Api.Migrations
                         new
                         {
                             MemberID = 1,
-                            Birthdate = new DateTime(2007, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
-                            CollegeProgram = "Software Application Development",
-                            FullName = "Hudson DeGrace",
-                            YearInProgram = "Junior"
+                            Birthdate = new DateTime(2007, 7, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Information technology software dev",
+                            FullName = "Mohamed Njie",
+                            YearInProgram = "2nd"
+                        },
+                        new
+                        {
+                            MemberID = 2,
+                            Birthdate = new DateTime(2007, 5, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "BS Software Application Development, BSIT: Data Technologies",
+                            FullName = "Nadia Cowins",
+                            YearInProgram = "2nd"
                         });
                 });
 #pragma warning restore 612, 618

@@ -233,15 +233,18 @@ namespace FinalProject.Api.Migrations
 
                     b.Property<string>("CollegeProgram")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("FullName")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(100)
+                        .HasColumnType("nvarchar(100)");
 
                     b.Property<string>("YearInProgram")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(10)
+                        .HasColumnType("nvarchar(10)");
 
                     b.HasKey("MemberID");
 
@@ -254,6 +257,14 @@ namespace FinalProject.Api.Migrations
                             Birthdate = new DateTime(2007, 7, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             CollegeProgram = "Information technology software dev",
                             FullName = "Mohamed Njie",
+                            YearInProgram = "2nd"
+                        },
+                        new
+                        {
+                            MemberID = 2,
+                            Birthdate = new DateTime(2007, 5, 6, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "BS Software Application Development, BSIT: Data Technologies",
+                            FullName = "Nadia Cowins",
                             YearInProgram = "2nd"
                         });
                 });
