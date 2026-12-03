@@ -266,6 +266,14 @@ namespace FinalProject.Api.Migrations
                             CollegeProgram = "BS Software Application Development, BSIT: Data Technologies",
                             FullName = "Nadia Cowins",
                             YearInProgram = "2nd"
+                        },
+                        new
+                        {
+                            MemberID = 3,
+                            Birthdate = new DateTime(2007, 7, 5, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            CollegeProgram = "Software Application Development",
+                            FullName = "Hudson DeGrace",
+                            YearInProgram = "Junior"
                         });
                 });
 #pragma warning restore 612, 618
